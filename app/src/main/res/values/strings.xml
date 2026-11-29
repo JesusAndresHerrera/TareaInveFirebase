@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Empleados Firebase</string>
+
+    <string name="titulo_lista">Empleados</string>
+    <string name="titulo_nuevo">Nuevo empleado</string>
+    <string name="titulo_editar">Editar empleado</string>
+
+    <string name="buscar_hint">Buscar por nombre o departamento</string>
+    <string name="agregar_empleado">Agregar empleado</string>
+    <string name="eliminar_empleado">Eliminar empleado</string>
+
+    <string name="cargando">Cargando empleados...</string>
+    <string name="lista_vacia">Aun no hay empleados.\nToca + para agregar el primero.</string>
+    <string name="sin_resultados">No se encontraron empleados con esa busqueda.</string>
+    <string name="sin_conexion_banner">Sin conexion a internet. Los cambios no se guardaran hasta que vuelva.</string>
+
+    <plurals name="conteo_empleados">
+        <item quantity="one">%d empleado</item>
+        <item quantity="other">%d empleados</item>
+    </plurals>
+    <string name="conteo_filtrado">%1$d de %2$d empleados</string>
+
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellido">Apellido</string>
+    <string name="hint_puesto">Puesto</string>
+    <string name="hint_departamento">Departamento</string>
+    <string name="hint_correo">Correo electronico</string>
+    <string name="hint_telefono">Telefono</string>
+    <string name="hint_salario">Salario (L)</string>
+    <string name="hint_fecha">Fecha de ingreso</string>
+
+    <string name="guardar">Guardar</string>
+    <string name="guardar_cambios">Guardar cambios</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="cancelar">Cancelar</string>
+
+    <string name="eliminar_titulo">Eliminar empleado?</string>
+    <string name="eliminar_mensaje">Se eliminara a %1$s de la base de datos. Esta accion no se puede deshacer.</string>
+
+    <string name="error_obligatorio">Este campo es obligatorio</string>
+    <string name="error_correo">Escribe un correo valido</string>
+    <string name="error_telefono">Telefono no valido (minimo 8 digitos)</string>
+    <string name="error_salario">Escribe un salario mayor que 0</string>
+    <string name="error_fecha">Selecciona la fecha de ingreso</string>
+
+    <string name="empleado_creado">Empleado guardado correctamente</string>
+    <string name="empleado_actualizado">Empleado actualizado correctamente</string>
+    <string name="empleado_eliminado">Empleado eliminado</string>
+    <string name="error_guardar">No se pudo guardar: %1$s</string>
+    <string name="error_eliminar">No se pudo eliminar: %1$s</string>
+    <string name="error_leer">No se pudieron leer los datos: %1$s</string>
+    <string name="error_sin_conexion">Sin conexion a internet. Revisa tu red e intentalo de nuevo.</string>
+
+    <string name="puesto_departamento">%1$s - %2$s</string>
+    <string name="detalle_empleado">%1$s - Ingreso: %2$s</string>
+</resources>
